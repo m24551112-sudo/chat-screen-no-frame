@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Tajawal:wght@400;500;700&amp;family=Almarai:wght@300;400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#4e644b",
+                    "on-secondary-fixed": "#111f04",
+                    "error-container": "#ffdad6",
+                    "on-background": "#1c1c14",
+                    "primary": "#182c17",
+                    "on-surface": "#1c1c14",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "error": "#ba1a1a",
+                    "surface-bright": "#fdf9ec",
+                    "primary-container": "#2d422b",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#241a00",
+                    "inverse-on-surface": "#f4f1e4",
+                    "surface-container": "#f1eee1",
+                    "on-error-container": "#93000a",
+                    "inverse-primary": "#b4cdae",
+                    "on-primary-container": "#96ae91",
+                    "inverse-surface": "#313128",
+                    "secondary": "#526440",
+                    "on-primary-fixed-variant": "#374c34",
+                    "on-secondary-fixed-variant": "#3b4c2a",
+                    "surface-dim": "#dddacd",
+                    "outline": "#747970",
+                    "on-secondary-container": "#556642",
+                    "tertiary-container": "#cba72f",
+                    "on-error": "#ffffff",
+                    "outline-variant": "#c3c8be",
+                    "tertiary-fixed": "#ffe088",
+                    "surface-container-low": "#f7f4e7",
+                    "surface": "#fdf9ec",
+                    "on-tertiary-container": "#4e3d00",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#ebe8db",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "secondary-fixed": "#d5e9bc",
+                    "primary-fixed": "#d0eac9",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#735c00",
+                    "surface-variant": "#e5e3d6",
+                    "background": "#fdf9ec",
+                    "secondary-container": "#d0e4b7",
+                    "surface-container-highest": "#e5e3d6",
+                    "primary-fixed-dim": "#b4cdae",
+                    "on-primary-fixed": "#0c200c",
+                    "secondary-fixed-dim": "#b9cda1",
+                    "on-surface-variant": "#434841"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Tajawal", "sans-serif"],
+                    "body": ["Almarai", "sans-serif"],
+                    "label": ["Almarai", "sans-serif"],
+                    "plus": ["Plus Jakarta Sans", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Almarai', sans-serif; }
+        .headline-font { font-family: 'Tajawal', sans-serif; font-weight: 700; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .message-shadow {
+            box-shadow: 0px 8px 24px rgba(24, 44, 23, 0.04);
+        }
+        .chat-container {
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 86c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zm76-26c.552 0 1-.448 1-1s-.448-1-1-1-1 .448-1 1 .448 1 1 1zM8 46c.552 0 1-.448 1-1s-.448-1-1-1-1 .448-1 1 .448 1 1 1z' fill='%23182c17' fill-opacity='0.02' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col selection:bg-secondary-container">
+<!-- Top AppBar (from Shared Components JSON) -->
+<header class="bg-stone-50/80 dark:bg-stone-900/80 backdrop-blur-md sticky top-0 z-50 shadow-[0px_8px_24px_rgba(24,44,23,0.06)]">
+<div class="flex flex-row-reverse items-center justify-between px-6 py-4 w-full">
+<!-- Trailing: Avatar & Call -->
+<div class="flex items-center gap-3 flex-row-reverse">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high ring-2 ring-primary/5 transition-transform active:scale-95 duration-200">
+<img alt="Donor profile picture" class="w-full h-full object-cover" data-alt="Close up portrait of a smiling young man with dark hair and friendly expression in soft outdoor natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyg-ZlGDzKK5lecqcmlRNP6DvaRruDolOQeE_pthWizmLSaNUnOZQ-J3SiGYdaqQlMAA0BaleoeGf8iaKSI8y-0cOngKdm1wTv-zPxqHCyKf03QAU5tAJbG3kwR1v1j3TlKqBXNBKmgaCte_a20U8w9goRW6att1t3NBxglRg9eUtPGDbHk-puT8hKibEvfgTr3nh6rUD-E08nXAIWi47vykRSk8WOdsKaGHLiVOlZtCDP5DYEqDPF3Oi3EwKd4-FC7yboPDE6KXA"/>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-primary hover:bg-emerald-50/50 transition-colors active:scale-95">
+<span class="material-symbols-outlined text-[24px]">call</span>
+</button>
+</div>
+<!-- Headline -->
+<h1 class="headline-font text-lg text-emerald-900 dark:text-emerald-50 tracking-tight">التواصل مع المتبرع</h1>
+<!-- Leading: Back Arrow -->
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-primary hover:bg-emerald-50/50 transition-colors active:scale-95">
+<span class="material-symbols-outlined text-[24px]">arrow_forward</span>
+</button>
+</div>
+</header>
+<!-- Chat Canvas -->
+<main class="flex-grow chat-container px-4 py-6 overflow-y-auto flex flex-col gap-6 max-w-3xl mx-auto w-full">
+<!-- Date Marker -->
+<div class="flex justify-center">
+<span class="px-4 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-xs font-bold font-label tracking-wide">اليوم</span>
+</div>
+<!-- Right Aligned (User) -->
+<div class="flex justify-start flex-row-reverse items-end gap-2 max-w-[85%] self-end">
+<div class="flex flex-col items-end gap-1">
+<div class="bg-surface-container-lowest text-primary px-5 py-3 rounded-t-2xl rounded-br-2xl message-shadow border border-outline-variant/10">
+<p class="text-[15px] leading-relaxed">السلام عليكم ، ردا على الفستان الاصفر المعروض لديك هل لازال متوفر؟</p>
+</div>
+<span class="text-[10px] text-stone-400 font-label px-1">02:15 م</span>
+</div>
+</div>
+<!-- Left Aligned (Donor) -->
+<div class="flex justify-start items-end gap-2 max-w-[85%] self-start">
+<div class="flex flex-col items-start gap-1">
+<div class="bg-secondary text-on-secondary px-5 py-3 rounded-t-2xl rounded-bl-2xl message-shadow">
+<p class="text-[15px] leading-relaxed">وعليكم السلام نعم متوفر</p>
+</div>
+<span class="text-[10px] text-stone-400 font-label px-1">02:16 م</span>
+</div>
+</div>
+<!-- Right Aligned (User) -->
+<div class="flex justify-start flex-row-reverse items-end gap-2 max-w-[85%] self-end">
+<div class="flex flex-col items-end gap-1">
+<div class="bg-surface-container-lowest text-primary px-5 py-3 rounded-t-2xl rounded-br-2xl message-shadow border border-outline-variant/10">
+<p class="text-[15px] leading-relaxed">حلو احتاجه لو سمحت هل فيه توصيل؟</p>
+</div>
+<span class="text-[10px] text-stone-400 font-label px-1">02:17 م</span>
+</div>
+</div>
+<!-- Left Aligned (Donor) -->
+<div class="flex justify-start items-end gap-2 max-w-[85%] self-start">
+<div class="flex flex-col items-start gap-1">
+<div class="bg-secondary text-on-secondary px-5 py-3 rounded-t-2xl rounded-bl-2xl message-shadow">
+<p class="text-[15px] leading-relaxed">اكيد ما عندي مشكلة اقدر اوصله لبيتك ، ممكن تعطيني العنوان</p>
+</div>
+<span class="text-[10px] text-stone-400 font-label px-1">02:18 م</span>
+</div>
+</div>
+<!-- Right Aligned (User) -->
+<div class="flex justify-start flex-row-reverse items-end gap-2 max-w-[85%] self-end">
+<div class="flex flex-col items-end gap-1">
+<div class="bg-surface-container-lowest text-primary px-5 py-3 rounded-t-2xl rounded-br-2xl message-shadow border border-outline-variant/10">
+<p class="text-[15px] leading-relaxed">بيتي بحي النور - شارع 15 - بجانب مسجد النور</p>
+</div>
+<span class="text-[10px] text-stone-400 font-label px-1">02:20 م</span>
+</div>
+</div>
+<!-- Left Aligned (Donor) -->
+<div class="flex justify-start items-end gap-2 max-w-[85%] self-start">
+<div class="flex flex-col items-start gap-1">
+<div class="bg-secondary text-on-secondary px-5 py-3 rounded-t-2xl rounded-bl-2xl message-shadow">
+<p class="text-[15px] leading-relaxed">تمام ، ان شاء الله اجي اليوم المساء الساعة 9</p>
+</div>
+<span class="text-[10px] text-stone-400 font-label px-1">02:22 م</span>
+</div>
+</div>
+<!-- Right Aligned (User) -->
+<div class="flex justify-start flex-row-reverse items-end gap-2 max-w-[85%] self-end">
+<div class="flex flex-col items-end gap-1">
+<div class="bg-surface-container-lowest text-primary px-5 py-3 rounded-t-2xl rounded-br-2xl message-shadow border border-outline-variant/10">
+<p class="text-[15px] leading-relaxed">الله يجزاك الخير ويكتب لك الاجر</p>
+</div>
+<div class="flex items-center gap-1 px-1">
+<span class="text-[10px] text-stone-400 font-label">02:25 م</span>
+<span class="material-symbols-outlined text-[14px] text-secondary">done_all</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Input Bar -->
+<footer class="p-4 bg-surface/80 backdrop-blur-xl border-t border-outline-variant/10 sticky bottom-0 z-50">
+<div class="max-w-3xl mx-auto flex items-center gap-3">
+<!-- Attachment -->
+<button class="w-12 h-12 flex items-center justify-center rounded-full bg-surface-container-high text-primary hover:bg-surface-container-highest transition-colors active:scale-95">
+<span class="material-symbols-outlined">add</span>
+</button>
+<!-- Input Area -->
+<div class="flex-grow relative flex items-center bg-surface-container-low rounded-full px-5 py-1 min-h-[48px] border border-outline-variant/20 focus-within:border-primary/30 transition-all">
+<input class="w-full bg-transparent border-none focus:ring-0 text-[15px] py-2 placeholder:text-stone-400" placeholder="اكتب رسالة..." type="text"/>
+<!-- Inner Icons -->
+<div class="flex items-center gap-2">
+<button class="text-stone-500 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+</button>
+<button class="text-stone-500 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">photo_camera</span>
+</button>
+</div>
+</div>
+<!-- Send Button -->
+<button class="w-12 h-12 flex items-center justify-center rounded-full bg-primary text-on-primary shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined transform -rotate-45" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+</footer>
+<!-- Decoration Element (Organic Wavy Shape) -->
+<div class="fixed top-1/4 -left-20 w-64 h-64 bg-secondary/5 rounded-full blur-3xl -z-10"></div>
+<div class="fixed bottom-1/4 -right-20 w-80 h-80 bg-primary/5 rounded-full blur-3xl -z-10"></div>
+</body></html>
